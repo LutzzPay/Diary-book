@@ -1,0 +1,7 @@
+{
+  "version": "2.2.0",
+  "notes": "AI sudah online, bisa pilih model Gemma gratis.",
+  "announcements": [
+    { "t": "Update 2.2.0 Tersedia!", "d": "AI sekarang online. Buka menu Update untuk dapat versi baru." }
+  ]
+}
